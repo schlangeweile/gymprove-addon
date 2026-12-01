@@ -1,5 +1,10 @@
 # GYMprove Home Assistant Add-on Repository
 
+> **Eingestellt (2026-12-01).** Das GYMprove-Add-on wird nicht mehr
+> weiterentwickelt. Produktiv läuft GYMprove als Docker-Compose-Stack auf einem
+> eigenen Host; die Add-on-Images werden nicht mehr gebaut und aus GHCR
+> entfernt. Dieses Repository bleibt nur als Archiv lesbar.
+
 [GYMprove](https://github.com/schlangeweile/gymprove-addon) — Trainingsplan &
 Trainingslogbuch für Bodybuilding und weitere Sportarten. Eigenständiger
 Dienst mit eigenem Login: **kein Ingress**, keine HA-Header-Abhängigkeit,
